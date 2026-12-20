@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 3177 · Document Numbering &amp; Index</title>
+<meta name="description" content="Number your documents and keep a searchable index.">
+<style>:root{--bg:#1c1c14;--a1:#f59e0b;--a2:#a3e635;--ink:#fafaf9;--paper:#2e2e22}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--a2)}header{padding:2rem 1rem 1rem;text-align:center;background:radial-gradient(60rem 20rem at 50% -5rem,var(--paper),transparent)}
+.icon{font-size:3rem}.kicker{letter-spacing:.18em;text-transform:uppercase;color:var(--a1);font-weight:700;font-size:.8rem}
+h1{margin:.2rem 0;font-size:clamp(1.6rem,5vw,2.6rem);overflow-wrap:break-word}.tag{color:var(--a1);font-weight:600}
+main{max-width:62rem;margin:0 auto;padding:1rem;display:grid;gap:1rem}
+section{background:var(--paper);border:1px solid color-mix(in srgb,var(--a1) 35%,transparent);border-radius:1rem;padding:1rem 1.2rem;min-width:0}
+button{background:var(--a1);color:#111;border:0;border-radius:.6rem;padding:.5rem .9rem;font-weight:700;cursor:pointer;margin:.2rem}
+button:hover{filter:brightness(1.1)}button.ghost{background:transparent;color:var(--a1);border:1px solid var(--a1)}
+input,textarea,select{width:100%;padding:.55rem;border-radius:.5rem;border:1px solid var(--a2);background:var(--bg);color:var(--ink);margin:.3rem 0}
+label{display:block;margin:.4rem 0}input[type=range],input[type=number],input[type=checkbox],input[type=radio],input[type=color]{width:auto}
+.langbar{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}.langbar button[aria-pressed=true]{outline:3px solid var(--a2)}
+.big{font-size:1.35rem;font-weight:700}.mono{font-family:ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.bar{display:block;height:1rem;background:var(--bg);border-radius:1rem;overflow:hidden;flex:1}.bar>span{display:block;height:100%;background:var(--a1)}
+.row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}.row>*{min-width:0}
+.grid2{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr))}
+.card{border:1px solid color-mix(in srgb,var(--a2) 45%,transparent);border-radius:.8rem;padding:.7rem .9rem;margin:.5rem 0}
+.chip{display:inline-block;border:1px solid var(--a1);color:var(--a1);border-radius:2rem;padding:.05rem .6rem;margin:.15rem;font-size:.85rem}
+.ok{color:#4ade80}.warn{color:#fbbf24}.err{color:#f87171}
+ul.clean{list-style:none;padding:0}ul.clean li{padding:.35rem 0;border-top:1px dashed color-mix(in srgb,var(--a1) 40%,transparent)}
+table{border-collapse:collapse;max-width:100%}td,th{padding:.3rem .6rem;border:1px solid var(--a2);overflow-wrap:anywhere}
+.diff-add{background:rgba(74,222,128,.18)}.diff-del{background:rgba(248,113,113,.18)}
+footer{text-align:center;padding:1.5rem 1rem;opacity:.9}
+body[data-layout=scroll] main{max-width:44rem}body[data-layout=dashboard] main{grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr))}
+body[data-layout=casefile] section{border-left:.5rem solid var(--a1);border-radius:.3rem}
+body[data-layout=timeline] section{border-radius:0 1.5rem 0 1.5rem}
+body[data-layout=steps] section{border-top:.5rem solid var(--a2)}
+</style>
+</head>
+<body data-layout="timeline">
+<header>
+<div class="icon" aria-hidden="true">🔖 🗂️</div>
+<p class="kicker">ARA 3177 · 31xx · <span id="groupName"></span></p>
+<h1 id="agentName"></h1>
+<p class="tag" id="tagline"></p>
+<nav class="langbar" aria-label="Language">
+<button data-lang="en">English</button><button data-lang="pt">Português</button><button data-lang="es">Español</button>
+</nav>
+</header>
+<main>
+<section aria-labelledby="toolTitle"><h2 id="toolTitle"></h2><p id="toolDesc"></p><div id="tool" data-tool="ara3177"></div></section>
+<section aria-labelledby="tipsTitle"><h2 id="tipsTitle"></h2><ul class="clean" id="tips"></ul></section>
+<section aria-labelledby="notesTitle"><h2 id="notesTitle"></h2><textarea id="notes" rows="4"></textarea><p id="saved" aria-live="polite"></p></section>
+</main>
+<footer><p id="privacy"></p><p><a id="hubLink" href="https://github.com/allyxzs/ara3199"></a></p></footer>
+<script id="agent-data" type="application/json">{"repo": "ara3177", "num": 3177, "ui": {"en": {"tool": "Tool", "tips": "Field tips", "notes": "My notes", "notesPh": "Write notes — saved only in this browser…", "saved": "Saved locally", "language": "Language", "privacy": "Local-first: your data, notes and language preference live only in this browser (localStorage). No account, no tracking, nothing is sent anywhere.", "hub": "Family hub"}, "pt": {"tool": "Ferramenta", "tips": "Dicas de campo", "notes": "Minhas notas", "notesPh": "Escreva notas — salvas só neste navegador…", "saved": "Salvo localmente", "language": "Idioma", "privacy": "Local-first: seus dados, notas e preferência de idioma vivem só neste navegador (localStorage). Sem conta, sem rastreamento, nada é enviado a lugar algum.", "hub": "Hub da família"}, "es": {"tool": "Herramienta", "tips": "Consejos de campo", "notes": "Mis notas", "notesPh": "Escribe notas — guardadas solo en este navegador…", "saved": "Guardado localmente", "language": "Idioma", "privacy": "Local-first: tus datos, notas y preferencia de idioma viven solo en este navegador (localStorage). Sin cuenta, sin rastreo, nada se envía a ningún sitio.", "hub": "Centro de la familia"}}, "name": {"en": "Document Numbering & Index", "pt": "Numerador e Índice de Documentos", "es": "Numerador e Índice de Documentos"}, "tagline": {"en": "Number your documents and keep a searchable index.", "pt": "Numere seus documentos e mantenha um índice pesquisável.", "es": "Numera tus documentos y mantén un índice con buscador."}, "group": {"en": "Documents", "pt": "Documentos", "es": "Documentos"}, "tips": {"en": ["Templates save retyping the same fields.", "Number and index early; searching later is painful.", "Compare versions before overwriting anything."], "pt": ["Modelos evitam redigitar os mesmos campos.", "Numere e indexe cedo; procurar depois é doloroso.", "Compare versões antes de sobrescrever qualquer coisa."], "es": ["Las plantillas evitan reescribir los mismos campos.", "Numera e indexa pronto; buscar después es doloroso.", "Compara versiones antes de sobrescribir nada."]}, "toolTitle": {"en": "Document numbering & index", "pt": "Numerador e índice de documentos", "es": "Numerador e índice de documentos"}, "toolDesc": {"en": "Number documents automatically and keep a searchable, exportable index.", "pt": "Numera documentos automaticamente e mantém índice pesquisável e exportável.", "es": "Numera documentos automáticamente y mantiene un índice buscable y exportable."}, "toolJs": "\nconst STR={en:{prefix:\"Prefix\",digits:\"Digits (zeros)\",next:\"Next number\",title:\"Document title\",cat:\"Category\",date:\"Date\",add:\"Add & number\",search:\"Search index\",all:\"All categories\",del:\"Delete\",warn:\"Deleting does not renumber the others - numbers stay stable.\",exportMd:\"Export index (Markdown)\",copy:\"Copy Markdown\",copied:\"Copied!\",empty:\"No documents yet.\",clear:\"Clear all\"},pt:{prefix:\"Prefixo\",digits:\"Dígitos (zeros)\",next:\"Próximo número\",title:\"Título do documento\",cat:\"Categoria\",date:\"Data\",add:\"Adicionar e numerar\",search:\"Pesquisar no índice\",all:\"Todas as categorias\",del:\"Excluir\",warn:\"Excluir não renumera os demais - os números ficam estáveis.\",exportMd:\"Exportar índice (Markdown)\",copy:\"Copiar Markdown\",copied:\"Copiado!\",empty:\"Nenhum documento ainda.\",clear:\"Limpar tudo\"},es:{prefix:\"Prefijo\",digits:\"Dígitos (ceros)\",next:\"Siguiente número\",title:\"Título del documento\",cat:\"Categoría\",date:\"Fecha\",add:\"Añadir y numerar\",search:\"Buscar en el índice\",all:\"Todas las categorías\",del:\"Eliminar\",warn:\"Eliminar no renumera los demás: los números quedan estables.\",exportMd:\"Exportar índice (Markdown)\",copy:\"Copiar Markdown\",copied:\"¡Copiado!\",empty:\"Aún no hay documentos.\",clear:\"Borrar todo\"}};\nconst s=STR[lang]||STR.en;\nconst esc=x=>String(x).replace(/[&<>\"']/g,c=>({\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\",\"'\":\"&#39;\"}[c]));\nlet st;try{st=JSON.parse(localStorage.getItem(NS+\"data\")||\"null\")}catch(e){st=null}\nif(!st||!Array.isArray(st.docs))st={prefix:\"DOC-\",digits:4,next:1,docs:[],q:\"\",filter:\"\"};\nfunction save(){try{localStorage.setItem(NS+\"data\",JSON.stringify(st))}catch(e){}}\nfunction fmt(n){return st.prefix+String(n).padStart(Math.max(1,Math.min(10,st.digits)),\"0\")}\nfunction render(){const cats=[];st.docs.forEach(d=>{if(d.cat&&cats.indexOf(d.cat)<0)cats.push(d.cat)});\n const list=st.docs.filter(d=>(!st.filter||d.cat===st.filter)&&(!st.q||(d.title+\" \"+d.cat+\" \"+fmt(d.num)).toLowerCase().indexOf(st.q.toLowerCase())>=0));\n const md=list.map(d=>\"- **\"+fmt(d.num)+\"** \"+d.title+(d.cat?\" (\"+d.cat+\")\":\"\")+(d.date?\" - \"+d.date:\"\")).join(\"\\n\");\n let h='<div class=\"grid2\"><label>'+esc(s.prefix)+'<input id=\"pre\" type=\"text\" value=\"'+esc(st.prefix)+'\"><\/label><label>'+esc(s.digits)+'<input id=\"dig\" type=\"number\" min=\"1\" max=\"10\" value=\"'+st.digits+'\"><\/label><label>'+esc(s.next)+'<input id=\"nxt\" type=\"number\" min=\"1\" value=\"'+st.next+'\"><\/label><\/div>';\n h+='<div class=\"grid2\"><label>'+esc(s.title)+'<input id=\"ti\" type=\"text\"><\/label><label>'+esc(s.cat)+'<input id=\"ca\" type=\"text\"><\/label><label>'+esc(s.date)+'<input id=\"da\" type=\"date\"><\/label><\/div>';\n h+='<div class=\"row\"><button type=\"button\" id=\"add\">'+esc(s.add)+'<\/button><button type=\"button\" class=\"ghost\" id=\"clr\">'+esc(s.clear)+'<\/button><\/div><p class=\"warn\">'+esc(s.warn)+'<\/p>';\n h+='<div class=\"row\"><label>'+esc(s.search)+'<input id=\"q\" type=\"search\" value=\"'+esc(st.q)+'\"><\/label><label>'+esc(s.cat)+'<select id=\"flt\"><option value=\"\">'+esc(s.all)+'<\/option>'+cats.map(c=>'<option'+(st.filter===c?\" selected\":\"\")+'>'+esc(c)+'<\/option>').join(\"\")+'<\/select><\/label><\/div>';\n if(!list.length)h+='<p>'+esc(s.empty)+'<\/p>';\n h+='<table><thead><tr><th>#<\/th><th>'+esc(s.title)+'<\/th><th>'+esc(s.cat)+'<\/th><th>'+esc(s.date)+'<\/th><th><\/th><\/tr><\/thead><tbody>';\n list.forEach(d=>{h+='<tr><td class=\"mono\">'+esc(fmt(d.num))+'<\/td><td>'+esc(d.title)+'<\/td><td>'+esc(d.cat)+'<\/td><td>'+esc(d.date)+'<\/td><td><button type=\"button\" class=\"ghost\" data-del=\"'+d.num+'\">'+esc(s.del)+'<\/button><\/td><\/tr>'});\n h+='<\/tbody><\/table><label>'+esc(s.exportMd)+'<textarea id=\"md\" rows=\"5\" readonly class=\"mono\">'+esc(md)+'<\/textarea><\/label><div class=\"row\"><button type=\"button\" id=\"copy\">'+esc(s.copy)+'<\/button><span id=\"msg\" class=\"ok\"><\/span><\/div>';\n el.innerHTML=h;\n const syncCfg=()=>{st.prefix=el.querySelector(\"#pre\").value;st.digits=Number(el.querySelector(\"#dig\").value)||4;st.next=Math.max(1,Number(el.querySelector(\"#nxt\").value)||1);save()};\n [\"#pre\",\"#dig\",\"#nxt\"].forEach(id=>el.querySelector(id).onchange=()=>{syncCfg();render()});\n el.querySelector(\"#add\").onclick=()=>{syncCfg();const ti=el.querySelector(\"#ti\").value.trim();if(!ti)return;st.docs.push({num:st.next,title:ti,cat:el.querySelector(\"#ca\").value.trim(),date:el.querySelector(\"#da\").value});st.next++;save();render()};\n el.querySelector(\"#clr\").onclick=()=>{st.docs=[];st.next=1;save();render()};\n el.querySelector(\"#q\").onchange=e=>{st.q=e.target.value;save();render()};\n el.querySelector(\"#flt\").onchange=e=>{st.filter=e.target.value;save();render()};\n el.querySelectorAll(\"[data-del]\").forEach(b=>b.onclick=()=>{st.docs=st.docs.filter(d=>String(d.num)!==b.dataset.del);save();render()});\n el.querySelector(\"#copy\").onclick=()=>{const t=el.querySelector(\"#md\");t.select();if(navigator.clipboard)navigator.clipboard.writeText(t.value);else document.execCommand(\"copy\");el.querySelector(\"#msg\").textContent=s.copied};\n}\nrender();\n"}</script>
+<script>
+const DATA=JSON.parse(document.getElementById("agent-data").textContent);
+const NS=DATA.repo+":";
+let lang=localStorage.getItem(NS+"lang")||"en"; if(!DATA.ui[lang])lang="en";
+const $=s=>document.querySelector(s);
+function render(){
+ const t=DATA.ui[lang];document.documentElement.lang={en:"en",pt:"pt-BR",es:"es"}[lang];
+ document.title=`ARA ${DATA.num} · ${DATA.name[lang]}`;
+ $("#agentName").textContent=DATA.name[lang];
+ $("#groupName").textContent=DATA.group[lang];
+ $("#tagline").textContent=DATA.tagline[lang];
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false"));
+ $("#toolTitle").textContent=t.tool+" · "+DATA.toolTitle[lang];$("#toolDesc").textContent=DATA.toolDesc[lang];
+ $("#tipsTitle").textContent=t.tips;
+ $("#tips").innerHTML=DATA.tips[lang].map(x=>`<li>${x}</li>`).join("");
+ $("#notesTitle").textContent=t.notes;$("#notes").placeholder=t.notesPh;$("#privacy").textContent=t.privacy;
+ $("#hubLink").textContent=t.hub+" · ARA 3199";
+ const el=$("#tool");el.innerHTML="";(new Function("el","t","lang","NS",DATA.toolJs))(el,t,lang,NS);
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;localStorage.setItem(NS+"lang",lang);render();});
+const notes=$("#notes");notes.value=localStorage.getItem(NS+"notes")||"";
+notes.addEventListener("input",()=>{localStorage.setItem(NS+"notes",notes.value);$("#saved").textContent=DATA.ui[lang].saved+" ✓";});
+render();
+</script>
+</body>
+</html>
